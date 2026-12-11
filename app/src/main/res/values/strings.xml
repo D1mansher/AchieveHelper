@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AchieveHelper</string>
+
+    <!-- 1. Вход -->
+    <string name="login_subtitle">Подскажем, какие достижения Steam добить первыми</string>
+    <string name="label_steam_id">SteamID64, имя из ссылки или ссылка на профиль</string>
+    <string name="login_hint">7656119… или nickname</string>
+    <string name="recent_accounts">Недавние аккаунты</string>
+    <string name="remove_account">Удалить из списка</string>
+    <string name="err_input">Введите SteamID64 (17 цифр), имя из ссылки steamcommunity.com/id/… или ссылку на профиль</string>
+    <string name="login_button">Загрузить профиль</string>
+    <string name="login_warning">Профиль и раздел «Игры» должны быть открыты в настройках Steam</string>
+        <string name="err_network">Нет соединения со Steam. Проверьте интернет.</string>
+    <string name="err_bad_key">Steam отклонил ключ API приложения</string>
+    <string name="err_no_user">Профиль не найден</string>
+    <string name="err_private">Профиль или раздел «Игры» скрыты настройками приватности</string>
+    <string name="err_library_empty">Библиотека пуста или скрыта настройками приватности</string>
+
+    <!-- Нижнее меню -->
+    <string name="nav_library">Библиотека</string>
+    <string name="nav_plan">План</string>
+    <string name="nav_stats">Статистика</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- 2. Библиотека -->
+    <plurals name="games">
+        <item quantity="one">%d игра</item>
+        <item quantity="few">%d игры</item>
+        <item quantity="many">%d игр</item>
+        <item quantity="other">%d игры</item>
+    </plurals>
+    <plurals name="achievements">
+        <item quantity="one">%d достижение</item>
+        <item quantity="few">%d достижения</item>
+        <item quantity="many">%d достижений</item>
+        <item quantity="other">%d достижения</item>
+    </plurals>
+    <string name="profile_summary">%1$s, %2$s</string>
+    <string name="switch_account">Сменить аккаунт</string>
+    <string name="search_hint">Поиск игры</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_in_progress">В процессе</string>
+    <string name="filter_complete" formatted="false">100%</string>
+    <string name="count_fmt">%1$d из %2$d</string>
+    <string name="percent_fmt">%1$d%%</string>
+    <string name="no_achievements">Нет достижений</string>
+    <string name="progress_unknown">Нет данных о достижениях</string>
+    <string name="list_empty">Здесь пока пусто</string>
+
+    <!-- 3. Достижения игры -->
+    <string name="progress_label">Прогресс</string>
+    <string name="filter_locked">Не получено</string>
+    <string name="filter_rare">Редкие</string>
+    <string name="status_done">Получено %1$s</string>
+    <string name="status_locked">Не получено</string>
+    <string name="hidden_desc">Скрытое достижение — описание откроется после получения</string>
+    <string name="how_to_get">Найти самому</string>
+    <string name="ai_label">Совет нейросети Алиса AI</string>
+    <string name="ai_ask">Как получить? Спросить нейросеть</string>
+    <string name="ai_more">Подробнее</string>
+    <string name="ai_error_key">Яндекс отклонил ключ нейросети. Проверьте YANDEX_API_KEY в Config.java.</string>
+    <string name="ai_error_credits">Нет доступа к Алисе AI: проверьте роли ключа, ID каталога и платёжный аккаунт Yandex Cloud.</string>
+    <string name="ai_error_limit">Слишком много запросов к нейросети. Попробуйте через минуту.</string>
+    <string name="ai_error">Нейросеть не ответила (ошибка %1$d). Проверьте интернет или попробуйте позже.</string>
+    <string name="cancel">Отмена</string>
+    <string name="btn_guides">Гайды</string>
+    <string name="btn_video">Видео</string>
+    <string name="add_plan">Добавить в план</string>
+    <string name="remove_plan">Убрать из плана</string>
+    <string name="all_done">Все достижения получены!</string>
+    <string name="no_browser">Не найден браузер</string>
+    <string name="diff_easy">Лёгкое</string>
+    <string name="diff_medium">Среднее</string>
+    <string name="diff_rare">Редкое</string>
+
+    <!-- 4. План добивания -->
+    <string name="plan_title">План добивания</string>
+    <string name="plan_first">Что первым</string>
+    <string name="plan_goals">Мои цели</string>
+    <string name="plan_done_fmt">Выполнено %1$d из %2$d</string>
+    <string name="plan_first_hint" formatted="false">Самые простые достижения в играх, которые ближе всего к 100%</string>
+    <string name="plan_goals_empty">Целей пока нет. Откройте достижение в игре и нажмите «Добавить в план».</string>
+    <string name="focus_on">Сейчас делаю</string>
+    <string name="focus_off">Больше не делаю</string>
+    <string name="focus_toggle">Отметить «Сейчас делаю»</string>
+    <string name="goal_focus_fmt">⚡ Сейчас делаю · %1$s</string>
+    <string name="goal_done_fmt">%1$s · получено %2$s</string>
+    <string name="goal_unlocked_one">🏆 Цель выполнена: %1$s</string>
+    <string name="goal_unlocked_many">🏆 Выполнено целей из плана: %1$d</string>
+
+    <!-- Уведомления о выполненных целях -->
+    <string name="notif_channel_name">Выполненные цели</string>
+    <string name="notif_channel_desc">Сообщение, когда достижение из плана получено в Steam</string>
+    <string name="notif_title">🏆 Цель выполнена: %1$s</string>
+    <string name="notif_text">%1$s\n%2$s</string>
+    <string name="plan_all_done">Все цели выполнены! 🎉</string>
+    <string name="plan_clear">Очистить план</string>
+    <string name="plan_clear_title">Очистить план?</string>
+    <string name="plan_clear_text">Все выполненные цели будут убраны из списка.</string>
+    <string name="plan_clear_ok">Очистить</string>
+    <string name="plan_first_empty">Пока нечего предложить. Дождитесь загрузки прогресса в библиотеке.</string>
+
+    <!-- 5. Статистика -->
+    <string name="stats_title">Статистика</string>
+    <string name="stats_achievements">Достижений</string>
+    <string name="stats_complete" formatted="false">Игр на 100%</string>
+    <string name="stats_rarest_empty">Пока нет данных — откройте несколько игр в библиотеке</string>
+    <string name="stats_average">Средний прогресс</string>
+    <string name="stats_hours">Часов в играх</string>
+    <string name="stats_trophies">Редкие трофеи</string>
+    <string name="stats_trophies_hint">Самые редкие из ваших достижений</string>
+    <string name="stats_trophy_players">у %1$s%% игроков</string>
+    <string name="stats_by_rarity">Ваши достижения по редкости</string>
+    <string name="stats_rarity_total">всего %1$d</string>
+    <string name="rarity_easy" formatted="false">Лёгкие · больше 20%</string>
+    <string name="rarity_medium" formatted="false">Средние · 5–20%</string>
+    <string name="rarity_rare" formatted="false">Редкие · 1–5%</string>
+    <string name="rarity_legend" formatted="false">Легендарные · меньше 1%</string>
+    <string name="stats_recent">Недавно получены</string>
+    <string name="today">сегодня</string>
+    <string name="yesterday">вчера</string>
+    <string name="days_ago">%1$d дн. назад</string>
+    <string name="stats_friends">Сравнение с друзьями</string>
+    <string name="stats_friends_hint">Нажмите на друга, чтобы сравнить прогресс</string>
+    <string name="friends_private">Список друзей пуст или скрыт настройками приватности</string>
+    <string name="you">Вы</string>
+    <string name="compare_pick">Игры для сравнения</string>
+    <string name="compare_button">Сравнить</string>
+    <string name="compare_percent">%1$d%%</string>
+    <string name="compare_lead">Вы впереди</string>
+    <string name="compare_behind">%1$s впереди</string>
+    <string name="compare_tie">Ничья</string>
+    <string name="compare_score_fmt">%1$d : %2$d</string>
+    <string name="compare_empty">Нет данных: профиль друга скрыт или у вас нет общих игр с достижениями</string>
+    <string name="compare_no_games">Сначала дождитесь загрузки библиотеки</string>
+
+    <!-- 6. Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme">Тема оформления</string>
+    <string name="settings_theme_hint">Нажмите, чтобы включить. Свою тему можно изменить долгим нажатием.</string>
+    <string name="settings_sound">Звук получения ачивки</string>
+    <string name="settings_data">Данные</string>
+    <string name="theme_classic">Классика</string>
+    <string name="theme_steam">Steam</string>
+    <string name="theme_emerald">Изумруд</string>
+    <string name="theme_sunset">Закат</string>
+    <string name="theme_neon">Неон</string>
+    <string name="theme_amethyst">Аметист</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_create">Создать свою тему</string>
+    <string name="theme_actions_edit">Изменить</string>
+    <string name="theme_actions_delete">Удалить</string>
+    <string name="sound_enabled">Играть звук</string>
+    <string name="sound_choose">Мелодия</string>
+    <string name="sound_test">Прослушать</string>
+    <string name="sound_dialog_title">Звук получения ачивки</string>
+    <string name="sound_arpeggio">Арпеджио</string>
+    <string name="sound_fanfare">Фанфары</string>
+    <string name="sound_bell">Колокольчик</string>
+    <string name="sound_coin">Монетка</string>
+    <string name="sound_system">Системный звук телефона…</string>
+    <string name="sound_file">Свой файл с телефона…</string>
+    <string name="sound_unknown">Без названия</string>
+    <string name="sound_file_error">Не удалось открыть файл</string>
+    <string name="ok">Готово</string>
+    <string name="cache_clear">Очистить кэш</string>
+    <string name="cache_clear_hint">Сохранённые достижения игр и советы нейросети. План не удаляется.</string>
+    <string name="cache_clear_title">Очистить кэш?</string>
+    <string name="cache_clear_text">Достижения загрузятся из Steam заново, советы нейросети придётся запросить ещё раз.</string>
+    <string name="cache_cleared">Кэш очищен</string>
+    <string name="version_fmt">AchieveHelper %1$s</string>
+
+    <!-- 7. Редактор темы -->
+    <string name="theme_new">Новая тема</string>
+    <string name="theme_edit">Изменить тему</string>
+    <string name="theme_name">Название</string>
+    <string name="theme_name_hint">Моя тема</string>
+    <string name="theme_preview">Предпросмотр</string>
+    <string name="theme_background">Фон</string>
+    <string name="theme_accent">Основной цвет</string>
+    <string name="theme_save">Сохранить и включить</string>
+    <string name="theme_delete">Удалить тему</string>
+    <string name="theme_delete_title">Удалить тему «%1$s»?</string>
+    <string name="theme_default_name">Моя тема</string>
+    <string name="bg_dark">Тёмный</string>
+    <string name="bg_amoled">Чёрный</string>
+    <string name="bg_navy">Синий</string>
+    <string name="bg_light">Светлый</string>
+    <string name="preview_progress">Выполнено 2 из 5</string>
+    <string name="preview_percent" formatted="false">40%</string>
+    <string name="preview_achievement">Ground Floor</string>
+    <string name="preview_focus">⚡ Сейчас делаю · Gang Beasts</string>
+
+    <string name="back">Назад</string>
+    <string name="avatar">Аватар</string>
+    <string name="icon">Иконка</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Карточка темы в настройках: мини-образец (фон, карточка, основной цвет) и название -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/card"
+    style="@style/Card"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Цвета образца задаются из кода -->
+        <FrameLayout
+            android:id="@+id/sample"
+            android:layout_width="match_parent"
+            android:layout_height="64dp">
+
+            <View
+                android:id="@+id/sampleAccent"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="top|start"
+                android:layout_margin="8dp"
+                android:background="@drawable/bg_dot" />
+
+            <View
+                android:id="@+id/sampleBar"
+                android:layout_width="36dp"
+                android:layout_height="6dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="14dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bg_badge" />
+
+            <View
+                android:id="@+id/sampleSurface"
+                android:layout_width="match_parent"
+                android:layout_height="22dp"
+                android:layout_gravity="bottom"
+                android:layout_margin="8dp"
+                android:background="@drawable/bg_badge" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/name"
+            style="@style/TextItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="8dp"
+            android:textSize="13sp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

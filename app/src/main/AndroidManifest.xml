@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Уведомление «Цель выполнена» (Android 13+ спрашивает разрешение) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Фоновая проверка запускается только при наличии сети -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Фоновая проверка целей продолжается после перезагрузки телефона -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AchieveHelper">
+
+        <!-- Экран 1: вход по SteamID64 -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Экран 2: библиотека игр -->
+        <activity android:name=".LibraryActivity" />
+
+        <!-- Экран 3: достижения выбранной игры -->
+        <activity
+            android:name=".GameActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Экран 4: план добивания -->
+        <activity android:name=".PlanActivity" />
+
+        <!-- Экран 5: статистика -->
+        <activity android:name=".StatsActivity" />
+
+        <!-- Экран 6: настройки (тема, звук, кэш, аккаунт) -->
+        <activity android:name=".SettingsActivity" />
+
+        <!-- Экран 7: редактор своей темы -->
+        <activity
+            android:name=".ThemeEditorActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Фоновая проверка целей плана раз в ~15 минут -->
+        <service
+            android:name=".GoalCheckJob"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+    </application>
+
+</manifest>

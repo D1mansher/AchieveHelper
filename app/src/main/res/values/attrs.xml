@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Цвета приложения. Значения задают накладки тем (theme_overlays.xml) -->
+<resources>
+    <attr name="appBg" format="color" />
+    <attr name="appSurface" format="color" />
+    <attr name="appStroke" format="color" />
+    <attr name="appText" format="color" />
+    <attr name="appTextSecondary" format="color" />
+    <attr name="appGrayBar" format="color" />
+    <attr name="appGreen" format="color" />
+    <attr name="appOrange" format="color" />
+    <attr name="appRed" format="color" />
+    <attr name="appPurple" format="color" />
+    <attr name="appAccent" format="color" />
+    <attr name="appAccentText" format="color" />
+    <attr name="appAccentOnDark" format="color" />
+    <attr name="appAccentOnLight" format="color" />
+    <attr name="appAccentBg" format="color" />
+    <attr name="appOnAccent" format="color" />
+    <attr name="appFocusBg" format="color" />
+    <attr name="appFocusStroke" format="color" />
+</resources>

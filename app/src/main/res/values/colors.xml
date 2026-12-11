@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Цвета интерфейса задаются темами (attrs.xml, theme_overlays.xml) и меняются в настройках.
+    Здесь только цвета, которые от темы не зависят.
+-->
+<resources>
+    <color name="launcher_bg">#FFFFFF</color>
+    <!-- Цвет иконки в уведомлении «Цель выполнена» (золото трофея) -->
+    <color name="notif_accent">#F5B301</color>
+</resources>

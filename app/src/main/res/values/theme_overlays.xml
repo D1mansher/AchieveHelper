@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Накладки тем. Тема приложения = фон (Bg.*) + основной цвет (Accent.*).
+    ThemeManager накладывает их поверх базовой темы при открытии экрана.
+    Файл сгенерирован скриптом — цвета подобраны так, чтобы читались на любом фоне.
+-->
+<resources>
+
+    <!-- Фон: Тёмный -->
+    <style name="Bg.Dark" parent="">
+        <item name="appBg">#121212</item>
+        <item name="appSurface">#1C1C1E</item>
+        <item name="appStroke">#303034</item>
+        <item name="appText">#FFFFFF</item>
+        <item name="appTextSecondary">#A0A0A5</item>
+        <item name="appGrayBar">#8E8E93</item>
+        <item name="appGreen">#4CD964</item>
+        <item name="appOrange">#FFA726</item>
+        <item name="appRed">#FF5A5F</item>
+        <item name="appPurple">#C77DFF</item>
+        <item name="appAccentText">?attr/appAccentOnDark</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+
+    <!-- Фон: Чёрный -->
+    <style name="Bg.Amoled" parent="">
+        <item name="appBg">#000000</item>
+        <item name="appSurface">#111113</item>
+        <item name="appStroke">#28282C</item>
+        <item name="appText">#FFFFFF</item>
+        <item name="appTextSecondary">#9A9AA0</item>
+        <item name="appGrayBar">#7C7C82</item>
+        <item name="appGreen">#4CD964</item>
+        <item name="appOrange">#FFA726</item>
+        <item name="appRed">#FF5A5F</item>
+        <item name="appPurple">#C77DFF</item>
+        <item name="appAccentText">?attr/appAccentOnDark</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+    </style>
+
+    <!-- Фон: Тёмно-синий -->
+    <style name="Bg.Navy" parent="">
+        <item name="appBg">#0B1220</item>
+        <item name="appSurface">#131C2E</item>
+        <item name="appStroke">#24314A</item>
+        <item name="appText">#F2F5FA</item>
+        <item name="appTextSecondary">#93A0B8</item>
+        <item name="appGrayBar">#6F7C94</item>
+        <item name="appGreen">#4CD964</item>
+        <item name="appOrange">#FFA726</item>
+        <item name="appRed">#FF5A5F</item>
+        <item name="appPurple">#C77DFF</item>
+        <item name="appAccentText">?attr/appAccentOnDark</item>
+        <item name="android:windowBackground">#0B1220</item>
+        <item name="android:statusBarColor">#0B1220</item>
+        <item name="android:navigationBarColor">#0B1220</item>
+    </style>
+
+    <!-- Фон: Светлый -->
+    <style name="Bg.Light" parent="">
+        <item name="appBg">#F2F3F7</item>
+        <item name="appSurface">#FFFFFF</item>
+        <item name="appStroke">#DADCE3</item>
+        <item name="appText">#15171C</item>
+        <item name="appTextSecondary">#5F6370</item>
+        <item name="appGrayBar">#A3A7B3</item>
+        <item name="appGreen">#1E9E45</item>
+        <item name="appOrange">#D97706</item>
+        <item name="appRed">#DC2626</item>
+        <item name="appPurple">#9333EA</item>
+        <item name="appAccentText">?attr/appAccentOnLight</item>
+        <item name="android:windowBackground">#F2F3F7</item>
+        <item name="android:statusBarColor">#F2F3F7</item>
+        <item name="android:navigationBarColor">#F2F3F7</item>
+    </style>
+
+    <!-- Основной цвет: Синий -->
+    <style name="Accent.Blue" parent="">
+        <item name="appAccent">#2F7BE0</item>
+        <item name="appAccentOnDark">#78A9EB</item>
+        <item name="appAccentOnLight">#2560AF</item>
+        <item name="appAccentBg">#382F7BE0</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C2F7BE0</item>
+        <item name="appFocusStroke">#992F7BE0</item>
+    </style>
+
+    <!-- Основной цвет: Голубой -->
+    <style name="Accent.Sky" parent="">
+        <item name="appAccent">#0EA5E9</item>
+        <item name="appAccentOnDark">#62C4F1</item>
+        <item name="appAccentOnLight">#0B81B6</item>
+        <item name="appAccentBg">#380EA5E9</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C0EA5E9</item>
+        <item name="appFocusStroke">#990EA5E9</item>
+    </style>
+
+    <!-- Основной цвет: Бирюзовый -->
+    <style name="Accent.Teal" parent="">
+        <item name="appAccent">#14B8A6</item>
+        <item name="appAccentOnDark">#66D1C5</item>
+        <item name="appAccentOnLight">#109081</item>
+        <item name="appAccentBg">#3814B8A6</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C14B8A6</item>
+        <item name="appFocusStroke">#9914B8A6</item>
+    </style>
+
+    <!-- Основной цвет: Зелёный -->
+    <style name="Accent.Green" parent="">
+        <item name="appAccent">#22C55E</item>
+        <item name="appAccentOnDark">#6FD996</item>
+        <item name="appAccentOnLight">#1B9A49</item>
+        <item name="appAccentBg">#3822C55E</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C22C55E</item>
+        <item name="appFocusStroke">#9922C55E</item>
+    </style>
+
+    <!-- Основной цвет: Лаймовый -->
+    <style name="Accent.Lime" parent="">
+        <item name="appAccent">#84CC16</item>
+        <item name="appAccentOnDark">#AFDE68</item>
+        <item name="appAccentOnLight">#679F11</item>
+        <item name="appAccentBg">#3884CC16</item>
+        <item name="appOnAccent">#15171C</item>
+        <item name="appFocusBg">#1C84CC16</item>
+        <item name="appFocusStroke">#9984CC16</item>
+    </style>
+
+    <!-- Основной цвет: Жёлтый -->
+    <style name="Accent.Yellow" parent="">
+        <item name="appAccent">#EAB308</item>
+        <item name="appAccentOnDark">#F1CE5E</item>
+        <item name="appAccentOnLight">#B78C06</item>
+        <item name="appAccentBg">#38EAB308</item>
+        <item name="appOnAccent">#15171C</item>
+        <item name="appFocusBg">#1CEAB308</item>
+        <item name="appFocusStroke">#99EAB308</item>
+    </style>
+
+    <!-- Основной цвет: Оранжевый -->
+    <style name="Accent.Orange" parent="">
+        <item name="appAccent">#F97316</item>
+        <item name="appAccentOnDark">#FBA468</item>
+        <item name="appAccentOnLight">#C25A11</item>
+        <item name="appAccentBg">#38F97316</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1CF97316</item>
+        <item name="appFocusStroke">#99F97316</item>
+    </style>
+
+    <!-- Основной цвет: Красный -->
+    <style name="Accent.Red" parent="">
+        <item name="appAccent">#EF4444</item>
+        <item name="appAccentOnDark">#F58585</item>
+        <item name="appAccentOnLight">#BA3535</item>
+        <item name="appAccentBg">#38EF4444</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1CEF4444</item>
+        <item name="appFocusStroke">#99EF4444</item>
+    </style>
+
+    <!-- Основной цвет: Розовый -->
+    <style name="Accent.Pink" parent="">
+        <item name="appAccent">#EC4899</item>
+        <item name="appAccentOnDark">#F388BD</item>
+        <item name="appAccentOnLight">#B83877</item>
+        <item name="appAccentBg">#38EC4899</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1CEC4899</item>
+        <item name="appFocusStroke">#99EC4899</item>
+    </style>
+
+    <!-- Основной цвет: Фиолетовый -->
+    <style name="Accent.Purple" parent="">
+        <item name="appAccent">#8B5CF6</item>
+        <item name="appAccentOnDark">#B495F9</item>
+        <item name="appAccentOnLight">#6C48C0</item>
+        <item name="appAccentBg">#388B5CF6</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C8B5CF6</item>
+        <item name="appFocusStroke">#998B5CF6</item>
+    </style>
+
+    <!-- Основной цвет: Индиго -->
+    <style name="Accent.Indigo" parent="">
+        <item name="appAccent">#6366F1</item>
+        <item name="appAccentOnDark">#9A9CF6</item>
+        <item name="appAccentOnLight">#4D50BC</item>
+        <item name="appAccentBg">#386366F1</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C6366F1</item>
+        <item name="appFocusStroke">#996366F1</item>
+    </style>
+
+    <!-- Основной цвет: Графит -->
+    <style name="Accent.Gray" parent="">
+        <item name="appAccent">#78808C</item>
+        <item name="appAccentOnDark">#A7ACB4</item>
+        <item name="appAccentOnLight">#5E646D</item>
+        <item name="appAccentBg">#3878808C</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C78808C</item>
+        <item name="appFocusStroke">#9978808C</item>
+    </style>
+</resources>

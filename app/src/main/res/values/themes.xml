@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Базовые темы: тёмная и светлая. Конкретные цвета приходят из накладок
+        Bg.* и Accent.* (theme_overlays.xml), их выбирает ThemeManager.
+        В манифесте — тёмная с фоном Dark и синим цветом, как было раньше.
+    -->
+    <style name="Theme.AchieveHelper.Base.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">?attr/appAccent</item>
+        <item name="colorOnPrimary">?attr/appOnAccent</item>
+        <item name="colorPrimaryContainer">?attr/appAccentBg</item>
+        <item name="colorOnPrimaryContainer">?attr/appAccentText</item>
+        <item name="colorSecondary">?attr/appAccent</item>
+        <item name="colorOnSecondary">?attr/appOnAccent</item>
+        <item name="colorSecondaryContainer">?attr/appAccentBg</item>
+        <item name="colorOnSecondaryContainer">?attr/appAccentText</item>
+        <item name="colorSurface">?attr/appSurface</item>
+        <item name="colorOnSurface">?attr/appText</item>
+        <item name="colorSurfaceContainerLowest">?attr/appSurface</item>
+        <item name="colorSurfaceContainerLow">?attr/appSurface</item>
+        <item name="colorSurfaceContainer">?attr/appSurface</item>
+        <item name="colorSurfaceContainerHigh">?attr/appSurface</item>
+        <item name="colorSurfaceContainerHighest">?attr/appSurface</item>
+        <item name="colorOnSurfaceVariant">?attr/appTextSecondary</item>
+        <item name="colorOutline">?attr/appStroke</item>
+        <item name="colorOutlineVariant">?attr/appStroke</item>
+        <item name="colorError">?attr/appRed</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="android:colorBackground">?attr/appBg</item>
+        <item name="colorOnBackground">?attr/appText</item>
+    </style>
+    <style name="Theme.AchieveHelper.Base.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">?attr/appAccent</item>
+        <item name="colorOnPrimary">?attr/appOnAccent</item>
+        <item name="colorPrimaryContainer">?attr/appAccentBg</item>
+        <item name="colorOnPrimaryContainer">?attr/appAccentText</item>
+        <item name="colorSecondary">?attr/appAccent</item>
+        <item name="colorOnSecondary">?attr/appOnAccent</item>
+        <item name="colorSecondaryContainer">?attr/appAccentBg</item>
+        <item name="colorOnSecondaryContainer">?attr/appAccentText</item>
+        <item name="colorSurface">?attr/appSurface</item>
+        <item name="colorOnSurface">?attr/appText</item>
+        <item name="colorSurfaceContainerLowest">?attr/appSurface</item>
+        <item name="colorSurfaceContainerLow">?attr/appSurface</item>
+        <item name="colorSurfaceContainer">?attr/appSurface</item>
+        <item name="colorSurfaceContainerHigh">?attr/appSurface</item>
+        <item name="colorSurfaceContainerHighest">?attr/appSurface</item>
+        <item name="colorOnSurfaceVariant">?attr/appTextSecondary</item>
+        <item name="colorOutline">?attr/appStroke</item>
+        <item name="colorOutlineVariant">?attr/appStroke</item>
+        <item name="colorError">?attr/appRed</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="android:colorBackground">?attr/appBg</item>
+        <item name="colorOnBackground">?attr/appText</item>
+    </style>
+
+    <!-- Тема по умолчанию (манифест, до выбора пользователя) -->
+    <style name="Theme.AchieveHelper" parent="Theme.AchieveHelper.Base.Dark">
+        <item name="appBg">#121212</item>
+        <item name="appSurface">#1C1C1E</item>
+        <item name="appStroke">#303034</item>
+        <item name="appText">#FFFFFF</item>
+        <item name="appTextSecondary">#A0A0A5</item>
+        <item name="appGrayBar">#8E8E93</item>
+        <item name="appGreen">#4CD964</item>
+        <item name="appOrange">#FFA726</item>
+        <item name="appRed">#FF5A5F</item>
+        <item name="appPurple">#C77DFF</item>
+        <item name="appAccent">#2F7BE0</item>
+        <item name="appAccentOnDark">#78A9EB</item>
+        <item name="appAccentOnLight">#2560AF</item>
+        <item name="appAccentText">?attr/appAccentOnDark</item>
+        <item name="appAccentBg">#382F7BE0</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appFocusBg">#1C2F7BE0</item>
+        <item name="appFocusStroke">#992F7BE0</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+
+    <style name="TextTitle">
+        <item name="android:textColor">?attr/appText</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextItem">
+        <item name="android:textColor">?attr/appText</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Заголовок раздела на экранах статистики и настроек -->
+    <style name="SectionTitle" parent="TextItem">
+        <item name="android:textSize">17sp</item>
+        <item name="android:layout_marginTop">24dp</item>
+    </style>
+
+    <style name="TextSecondary">
+        <item name="android:textColor">?attr/appTextSecondary</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Бейдж редкости: фон и цвет текста задаются из кода (класс Rarity) -->
+    <style name="Badge">
+        <item name="android:background">@drawable/bg_badge</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">?attr/appSurface</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="strokeColor">?attr/appStroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Rounded">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <style name="Circle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
